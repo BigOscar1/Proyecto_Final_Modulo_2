@@ -1,0 +1,357 @@
+{
+  "hospitals": [
+    {
+      "id": 1,
+      "name": "CAJA PETROLERA DE SALUD (SANTA CRUZ)"
+    },
+    {
+      "id": 2,
+      "name": "CLINICA CIES SANTA CRUZ"
+    },
+    {
+      "id": 3,
+      "name": "CLINICA FOIANINI"
+    },
+    {
+      "id": 4,
+      "name": "CLINICA INCOR"
+    },
+    {
+      "id": 5,
+      "name": "CLINICA NEUROPSIQUIATRICA MONTE SINAI"
+    },
+    {
+      "id": 6,
+      "name": "HOSPITAL ALFONSO GUMUCIO REYES-MONTERO"
+    },
+    {
+      "id": 7,
+      "name": "HOSPITAL DE 3ER NIVEL DE MONTERO"
+    },
+    {
+      "id": 8,
+      "name": "HOSPITAL DE LA MASCULINO PERCY BOLAND RODRIGUEZ"
+    },
+    {
+      "id": 9,
+      "name": "HOSPITAL DE NINOS MARIO ORTIZ SUAREZ"
+    },
+    {
+      "id": 10,
+      "name": "HOSPITAL DEL OJO"
+    },
+    {
+      "id": 11,
+      "name": "HOSPITAL GUARACACHI-C.P.S."
+    },
+    {
+      "id": 12,
+      "name": "HOSPITAL JAPONES"
+    },
+    {
+      "id": 13,
+      "name": "HOSPITAL MUNICIPAL BAJIO DEL ORIENTE"
+    },
+    {
+      "id": 14,
+      "name": "HOSPITAL MUNICIPAL FRANCES"
+    },
+    {
+      "id": 15,
+      "name": "HOSPITAL MUNICIPAL PAMPA DE LA ISLA"
+    },
+    {
+      "id": 16,
+      "name": "HOSPITAL MUNICIPAL PLAN 3000"
+    },
+    {
+      "id": 17,
+      "name": "HOSPITAL MUNICIPAL VILLA 1.º DE MAYO"
+    },
+    {
+      "id": 18,
+      "name": "HOSPITAL OBRERO N.º 3 (CNS SANTA CRUZ)"
+    },
+    {
+      "id": 19,
+      "name": "HOSPITAL PSIQUIATRICO BENITO MENNI"
+    },
+    {
+      "id": 20,
+      "name": "HOSPITAL SAN JUAN DE DIOS"
+    },
+    {
+      "id": 21,
+      "name": "HOSPITAL SANTA CRUZ C.P.S."
+    },
+    {
+      "id": 22,
+      "name": "INSTITUTO DEL OJO MOLINA"
+    },
+    {
+      "id": 23,
+      "name": "INSTITUTO ONCOLOGICO DEL ORIENTE BOLIVIANO"
+    },
+    {
+      "id": 24,
+      "name": "NEUROCENTER"
+    }
+  ],
+  "specialties": [
+    {
+      "id": 1,
+      "name": "ANATOMIA PATOLOGICA"
+    },
+    {
+      "id": 2,
+      "name": "ANESTESIOLOGIA"
+    },
+    {
+      "id": 3,
+      "name": "CIRUGIA GENERAL"
+    },
+    {
+      "id": 4,
+      "name": "CIRUGIA ONCOLOGICA"
+    },
+    {
+      "id": 5,
+      "name": "CIRUGIA PEDIATRICA"
+    },
+    {
+      "id": 6,
+      "name": "CIRUGIA VASCULAR"
+    },
+    {
+      "id": 7,
+      "name": "COLOPROCTOLOGIA"
+    },
+    {
+      "id": 8,
+      "name": "DERMATOLOGIA"
+    },
+    {
+      "id": 9,
+      "name": "EMERGENCIOLOGIA"
+    },
+    {
+      "id": 10,
+      "name": "ENDOCRINOLOGIA"
+    },
+    {
+      "id": 11,
+      "name": "GASTROENTEROLOGIA CLINICA"
+    },
+    {
+      "id": 12,
+      "name": "GINECOLOGIA Y OBSTETRICIA"
+    },
+    {
+      "id": 13,
+      "name": "IMAGENOLOGIA"
+    },
+    {
+      "id": 14,
+      "name": "MEDICINA CRITICA Y TERAPIA INTENSIVA"
+    },
+    {
+      "id": 15,
+      "name": "MEDICINA DEL TRABAJO"
+    },
+    {
+      "id": 16,
+      "name": "MEDICINA FAMILIAR"
+    },
+    {
+      "id": 17,
+      "name": "MEDICINA INTERNA"
+    },
+    {
+      "id": 18,
+      "name": "NEFROLOGIA"
+    },
+    {
+      "id": 19,
+      "name": "NEONATOLOGIA"
+    },
+    {
+      "id": 20,
+      "name": "NEUROCIRUGIA"
+    },
+    {
+      "id": 21,
+      "name": "NEUROLOGIA"
+    },
+    {
+      "id": 22,
+      "name": "OBSTETRICIA"
+    },
+    {
+      "id": 23,
+      "name": "OFTALMOLOGIA"
+    },
+    {
+      "id": 24,
+      "name": "ONCOLOGIA CLINICA"
+    },
+    {
+      "id": 25,
+      "name": "ONCOLOGIA GINECOLOGICA"
+    },
+    {
+      "id": 26,
+      "name": "PEDIATRIA"
+    },
+    {
+      "id": 27,
+      "name": "PSIQUIATRIA"
+    },
+    {
+      "id": 28,
+      "name": "RADIO ONCOLOGIA"
+    },
+    {
+      "id": 29,
+      "name": "REUMATOLOGIA"
+    },
+    {
+      "id": 30,
+      "name": "SALUD FAMILIAR COMUNITARIA INTERCULTURAL"
+    },
+    {
+      "id": 31,
+      "name": "TERAPIA INTENSIVA PEDIATRICA"
+    },
+    {
+      "id": 32,
+      "name": "TRAUMATOLOGIA Y ORTOPEDIA"
+    },
+    {
+      "id": 33,
+      "name": "UROLOGIA"
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "fullname": "JUAN PABLO MORALESS",
+      "ci": "7894561",
+      "phone": "76012345",
+      "email": "juan.morales@example.com",
+      "birthdate": "1992-03-15",
+      "gender": "MASCULINO",
+      "hospitalId": 18,
+      "specialtyId": 33
+    },
+    {
+      "id": 2,
+      "fullname": "MARIA ELENA RIVERA",
+      "ci": "6543210 SC",
+      "email": "maria.rivera@example.com",
+      "gender": "FEMENINO",
+      "phone": "+591 76345678",
+      "birthdate": "1990-07-22",
+      "specialtyId": 12,
+      "hospitalId": 18
+    },
+    {
+      "id": 3,
+      "fullname": "CARLOS EDUARDO SALAZAR",
+      "ci": "8123456 SC",
+      "email": "carlos.salazar@example.com",
+      "gender": "MASCULINO",
+      "phone": "+591 76456789",
+      "birthdate": "1994-11-05",
+      "specialtyId": 6,
+      "hospitalId": 6
+    },
+    {
+      "id": 4,
+      "fullname": "KAREN VALERIA SUAREZ",
+      "ci": "7012345 SC",
+      "email": "karen.suarez@example.com",
+      "gender": "FEMENINO",
+      "phone": "+591 76567890",
+      "birthdate": "1989-01-30",
+      "specialtyId": 24,
+      "hospitalId": 22
+    },
+    {
+      "id": 5,
+      "fullname": "DIEGO ALEJANDRO ROJAS",
+      "ci": "7987654",
+      "phone": "76678901",
+      "email": "diego.rojas@example.com",
+      "birthdate": "1993-06-18",
+      "gender": "OTROS",
+      "hospitalId": 13,
+      "specialtyId": 1
+    },
+    {
+      "id": 6,
+      "fullname": "PAULA ANDREA MENDOZA",
+      "ci": "7456123 SC",
+      "email": "paula.mendoza@example.com",
+      "gender": "FEMENINO",
+      "phone": "+591 76789012",
+      "birthdate": "1995-12-03",
+      "specialtyId": 30,
+      "hospitalId": 15
+    },
+    {
+      "id": 7,
+      "fullname": "LUIS MIGUEL VARGAS",
+      "ci": "7567890 SC",
+      "email": "luis.vargas@example.com",
+      "gender": "MASCULINO",
+      "phone": "+591 76890123",
+      "birthdate": "1988-04-27",
+      "specialtyId": 14,
+      "hospitalId": 5
+    },
+    {
+      "id": 8,
+      "fullname": "VALERIA NOEMI CAMPOS",
+      "ci": "7345678 SC",
+      "email": "valeria.campos@example.com",
+      "gender": "FEMENINO",
+      "phone": "+591 76901234",
+      "birthdate": "1996-08-09",
+      "specialtyId": 19,
+      "hospitalId": 11
+    },
+    {
+      "id": 9,
+      "fullname": "MARIO ESTEBAN PEREZ",
+      "ci": "7654321 SC",
+      "email": "mario.perez@example.com",
+      "gender": "MASCULINO",
+      "phone": "+591 77012345",
+      "birthdate": "1990-02-14",
+      "specialtyId": 27,
+      "hospitalId": 24
+    },
+    {
+      "id": 10,
+      "fullname": "SOFIA GABRIELA LOPEZ",
+      "ci": "7234567 SC",
+      "email": "sofia.lopez@example.com",
+      "gender": "FEMENINO",
+      "phone": "+591 77123456",
+      "birthdate": "1991-10-10",
+      "specialtyId": 17,
+      "hospitalId": 2
+    },
+    {
+      "id": 11,
+      "fullname": "PRUEBA",
+      "ci": "6245981",
+      "phone": "62459811",
+      "email": "prueba@gmail.com",
+      "birthdate": "0995-01-10",
+      "gender": "MASCULINO",
+      "hospitalId": 15,
+      "specialtyId": 21
+    }
+  ]
+}

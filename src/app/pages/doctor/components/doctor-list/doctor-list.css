@@ -1,0 +1,22 @@
+:host {
+  display: block;
+}
+
+button {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 0 #3730a3;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px 2px rgba(0, 0, 0, 0.3);
+}
+
+.img-120 {
+  max-width: 120px;
+}
+
+.mayusculas {
+  text-transform: uppercase;
+}

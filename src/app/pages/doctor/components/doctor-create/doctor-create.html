@@ -1,0 +1,166 @@
+<div class="container mx-auto w-50 m-5">
+  <h3 class="mb-5">Formulario de Residente</h3>
+  <form class="row g-3" [formGroup]="doctorForm" (ngSubmit)="onSubmit()" autocomplete="off">
+    <div class="form-group row mb-2 align-items-center">
+      <label class="col-xl-2 col-sm-3 col-form-label" for="fullname">Nombre completo:</label>
+      <div class="col-xl-10 col-sm-9">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Nombre Completo"
+          id="fullname"
+          formControlName="fullname"
+          [class.is-invalid]="isFieldInvalid('fullname')"
+        />
+        <div class="invalid-feedback" *ngIf="isFieldInvalid('fullname')">
+          {{ getErrorMessage('fullname') }}
+        </div>
+      </div>
+    </div>
+
+    <div class="form-group row mb-2 align-items-center">
+      <label class="col-xl-2 col-sm-3 col-form-label" for="ci">CI</label>
+      <div class="col-xl-10 col-sm-9">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Carnet de Identidad"
+          id="ci"
+          formControlName="ci"
+          [class.is-invalid]="isFieldInvalid('ci')"
+        />
+        <div class="invalid-feedback" *ngIf="isFieldInvalid('ci')">
+          {{ getErrorMessage('ci') }}
+        </div>
+      </div>
+    </div>
+
+    <div class="form-group row mb-2 align-items-center">
+      <label class="col-xl-2 col-sm-3 col-form-label" for="phone">Celular</label>
+      <div class="col-xl-10 col-sm-9">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Celular"
+          id="phone"
+          formControlName="phone"
+          inputmode="numeric"
+          pattern="[0-9]*"
+          [class.is-invalid]="isFieldInvalid('phone')"
+        />
+        <div class="invalid-feedback" *ngIf="isFieldInvalid('phone')">
+          {{ getErrorMessage('phone') }}
+        </div>
+      </div>
+    </div>
+
+    <div class="form-group row mb-2 align-items-center">
+      <label class="col-xl-2 col-sm-3 col-form-label" for="email">Email</label>
+      <div class="col-xl-10 col-sm-9">
+        <input
+          type="email"
+          class="form-control"
+          placeholder="Correo Electronico"
+          id="email"
+          formControlName="email"
+          [class.is-invalid]="isFieldInvalid('email')"
+        />
+        <div class="invalid-feedback" *ngIf="isFieldInvalid('email')">
+          {{ getErrorMessage('email') }}
+        </div>
+      </div>
+    </div>
+
+    <div class="form-group row mb-2 align-items-center">
+      <label class="col-xl-2 col-sm-3 col-form-label" for="birthdate">Fecha de nacimiento</label>
+      <div class="col-xl-10 col-sm-9">
+        <input
+          type="date"
+          class="form-control"
+          placeholder="00/00/0000"
+          id="birthdate"
+          formControlName="birthdate"
+          [class.is-invalid]="isFieldInvalid('birthdate')"
+        />
+        <div class="invalid-feedback" *ngIf="isFieldInvalid('birthdate')">
+          {{ getErrorMessage('birthdate') }}
+        </div>
+      </div>
+    </div>
+
+    <div class="form-group row mb-2 align-items-center">
+      <label for="gender" class="col-xl-2 col-sm-3 col-form-label">Género</label>
+      <div class="col-xl-10 col-sm-9">
+        <select
+          id="gender"
+          class="form-select"
+          formControlName="gender"
+          [class.is-invalid]="isFieldInvalid('gender')"
+        >
+          <option value="" disabled selected>Seleccione una opción</option>
+          <option *ngFor="let gender of genderOptions" [value]="gender.value">
+            {{ gender.label }}
+          </option>
+        </select>
+        <div class="invalid-feedback" *ngIf="isFieldInvalid('gender')">
+          {{ getErrorMessage('gender') }}
+        </div>
+      </div>
+    </div>
+
+    <div class="form-group row mb-2 align-items-center">
+      <label for="hospitalId" class="col-xl-2 col-sm-3 col-form-label">Hospital</label>
+      <div class="col-xl-10 col-sm-9">
+        <select
+          id="hospitalId"
+          class="form-select"
+          formControlName="hospitalId"
+          [class.is-invalid]="isFieldInvalid('hospital')"
+        >
+          <option value=0 disabled selected>Seleccione una opción</option>
+          <option *ngFor="let hospital of hospitalOptions$ | async" [ngValue]="hospital.id">
+            {{ hospital.name }}
+          </option>
+        </select>
+        <div class="invalid-feedback" *ngIf="isFieldInvalid('hospital')">
+          {{ getErrorMessage('hospital') }}
+        </div>
+      </div>
+    </div>
+
+    <div class="form-group row mb-2 align-items-center">
+      <label for="specialtyId" class="col-xl-2 col-sm-3 col-form-label">Especialidad</label>
+      <div class="col-xl-10 col-sm-9">
+        <select
+          id="specialtyId"
+          class="form-select"
+          formControlName="specialtyId"
+          [class.is-invalid]="isFieldInvalid('specialty')"
+        >
+          <option value=0 disabled selected>Seleccione una opción</option>
+          <option *ngFor="let specialty of specialtyOptions$ | async" [ngValue]="specialty.id">
+            {{ specialty.name }}
+          </option>
+        </select>
+        <div class="invalid-feedback" *ngIf="isFieldInvalid('specialty')">
+          {{ getErrorMessage('specialty') }}
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex gap-2 justify-content-end">
+      <button
+        type="button"
+        class="btn btn-secondary"
+        (click)="onCancel()"
+        [disabled]="isSubmitting"
+      >
+        Cancelar
+      </button>
+      <button type="submit" class="btn btn-primary" [disabled]="isSubmitting">
+        {{ isSubmitting ? 'Guardando...' : 'Guardar' }}
+      </button>
+      <!-- <button type="button" (click)="doctorForm.markAllAsTouched()">Probar errores</button> -->
+    </div>
+  </form>
+</div>
